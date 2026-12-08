@@ -3,7 +3,7 @@ public class Main {
     public static void main(String[] args) {
 
         // Para crear una habitación primero necesitamos una casa
-        Casa casa = new Casa("Calle Mayor 5");
+        Casa casa = new Casa("Calle Mayor 4");
         Casa.Habitacion habitacion = casa.new Habitacion("Salón");
         habitacion.imprimir();
 
